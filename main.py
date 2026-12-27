@@ -1,6 +1,6 @@
 import os
 
-LINE = "Out for New Year's Day, back Monday — my inbox-zero resolution made it into 2027 and died on your email."
+LINE = "Out for New Year's Day, back Monday — you and this auto-reply both worked January 1, and only one of you is getting promoted."
 
 
 def main():
