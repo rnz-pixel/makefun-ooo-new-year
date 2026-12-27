@@ -1,6 +1,6 @@
 import os
 
-LINE = "Out for New Year's Day — congratulations, your 'quick question' gets all weekend to mature into Monday's first emergency."
+LINE = "Out for New Year's Day, back Monday — my inbox-zero resolution made it into 2027 and died on your email."
 
 
 def main():
